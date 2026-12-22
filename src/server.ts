@@ -44,6 +44,19 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+// The router answers a slashless page address with a temporary redirect, which makes search
+// engines keep the slashless address as canonical. Make that one redirect permanent.
+function permanentTrailingSlashRedirect(request: Request, response: Response): Response {
+  if (response.status !== 307 || (request.method !== "GET" && request.method !== "HEAD")) return response;
+  const location = response.headers.get("location");
+  if (!location) return response;
+  const from = new URL(request.url);
+  const to = new URL(location, from);
+  if (to.origin !== from.origin || to.pathname !== `${from.pathname}/` || to.search !== from.search) return response;
+  const headers = new Headers(response.headers);
+  return new Response(null, { status: 301, headers });
+}
+
 // Hosting compresses every response at the edge. Never compress a body (gzip, brotli,
 // CompressionStream) or set content-encoding here or in a server route: the body gets encoded
 // twice and renders garbled.
@@ -52,7 +65,7 @@ export default {
     try {
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
-      return await normalizeCatastrophicSsrResponse(response);
+      return await normalizeCatastrophicSsrResponse(permanentTrailingSlashRedirect(request, response));
     } catch (error) {
       console.error(error);
       return new Response(renderErrorPage(), {

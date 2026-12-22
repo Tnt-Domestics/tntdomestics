@@ -29,6 +29,7 @@ describe('Structured business details', () => {
   it('preserves the requested phone, email, UEI, credentials and provider', () => {
     const graph = pageGraph('/aviation/', 'Aviation', 'Aircraft cleaning', { service: 'Aircraft cleaning' })['@graph'];
     expect(graph.find(node => node['@type'] === 'LocalBusiness')).toMatchObject({ '@id': BUSINESS_ID, telephone: '+18305005791', email: 'management@tntdomestics.com', naics: '561720', identifier: { propertyID: 'UEI', value: 'Z11EBUHZY3U5' }, hasCredential: ['MBE', 'WBE', 'SBE', 'HUB', 'AABE'].map(name => ({ '@type': 'EducationalOccupationalCredential', name })) });
+    expect(graph.find(node => node['@type'] === 'LocalBusiness')?.['openingHoursSpecification']).toEqual([{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '19:00' }, { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '08:00', closes: '18:00' }]);
     expect(graph.find(node => node['@type'] === 'Service')?.['provider']).toEqual({ '@id': BUSINESS_ID });
   });
   it('reads linked FAQ answers as visible text without dropping phone or email labels', () => {

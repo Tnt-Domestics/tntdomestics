@@ -15,3 +15,4 @@
 - Public sitemap paths derive from the router with required staticData.sitemap decisions; sitemapLastmod records only a fixed, significant page-content update date. Why: new routes stay explicit and sitemap generation never fabricates freshness.
 - Per-page pageHead emits one structured-data graph through the browser-safe structured-data helper; linked FAQ answers use text-bearing React elements. Why: identical FAQ text can be read during SSR without rendering a second tree.
 - Homepage background and sharing thumbnail are configured independently; sharing tags use an absolute public-domain CDN URL and a 1200×630 rendition. Why: changing the homepage background must preserve the separately selected thumbnail.
+- Trailing-slash redirects are made permanent (301) in `src/server.ts`, and retired page addresses redirect with `statusCode: 301` in their route's `beforeLoad`. Why: temporary redirects made Google index the slashless address instead of the canonical one.

@@ -1,13 +1,9 @@
-import { aviationFaqs } from "@/content/faqs";
-import { createFileRoute } from "@tanstack/react-router";
-import PrivateJet from "@/pages/PrivateJet";
-import { pageHead } from "@/lib/seo";
+import { createFileRoute, redirect } from "@tanstack/react-router";
 
+// Old address of the aviation page: send visitors and search engines to /aviation/ for good.
 export const Route = createFileRoute("/private-jet-cleaning")({
   staticData: { sitemap: false },
-  head: () => ({
-    ...pageHead("/private-jet-cleaning/", "Private Jet & Aviation Cleaning | TNT Domestics", "Aircraft interior detailing, cabin sanitization, exterior wash and post-charter turnaround across Texas, California & Hawaii.", { faqs: aviationFaqs, service: "Private Jet & Aircraft Cleaning" }),
-    links: [{ rel: "canonical", href: "https://tntdomestics.com/aviation/" }],
-  }),
-  component: PrivateJet,
+  beforeLoad: () => {
+    throw redirect({ to: "/aviation/", statusCode: 301 });
+  },
 });

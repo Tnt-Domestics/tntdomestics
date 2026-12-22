@@ -45,7 +45,7 @@ const Footer = () => {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-semibold mb-4">Quick Links</h4>
+            <h3 className="font-semibold mb-4">Quick Links</h3>
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.label}>
@@ -59,7 +59,7 @@ const Footer = () => {
 
           {/* Services */}
           <div>
-            <h4 className="font-semibold mb-4">Services</h4>
+            <h3 className="font-semibold mb-4">Services</h3>
             <ul className="space-y-2">
               {services.map((service) => (
                 <li key={service.href}>
@@ -73,7 +73,7 @@ const Footer = () => {
 
           {/* Contact */}
           <div>
-            <h4 className="font-semibold mb-4">Contact</h4>
+            <h3 className="font-semibold mb-4">Contact</h3>
             <div className="space-y-2 text-sm text-primary-foreground/70">
               <p>Tara Sydnor, Project Manager</p>
               <p>
