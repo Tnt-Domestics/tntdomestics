@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router';
-import { ArrowRight, Shield, Star, Award } from 'lucide-react';
+import { ArrowRight, Phone, Shield, Star, Award } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import heroImage from '@/assets/hero-bg.jpg';
 
@@ -77,6 +77,12 @@ const Hero = () => {
                 Request a Quote
                 <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
               </Link>
+            </Button>
+            <Button size="lg" variant="secondary" className="shadow-elevated" asChild>
+              <a href="tel:830-500-5791">
+                <Phone aria-hidden="true" className="w-5 h-5 mr-2" />
+                Call Us: 830-500-5791
+              </a>
             </Button>
           </div>
         </div>
