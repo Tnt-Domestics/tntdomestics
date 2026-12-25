@@ -7,11 +7,11 @@ import Footer from '@/components/Footer';
 import FaqSection from '@/components/FaqSection';
 import CallButton from '@/components/CallButton';
 import { aviationFaqs } from '@/content/faqs';
-import jetHero from '@/assets/natural-cabin.jpg.asset.json';
-import jetAfter1 from '@/assets/natural-cabin-detail.jpg.asset.json';
-import jetAfter2 from '@/assets/natural-aircraft.jpg.asset.json';
-import jetGalley from '@/assets/natural-cabin-detail.jpg.asset.json';
-import jetExteriorFull from '@/assets/natural-aircraft-sunset.jpg.asset.json';
+import jetHero from '@/assets/jet-hero.jpg';
+import jetAfter1 from '@/assets/jet-after-1.jpg';
+import jetAfter2 from '@/assets/jet-after-2.jpg';
+import jetGalley from '@/assets/jet-galley.jpg';
+import jetExteriorFull from '@/assets/jet-exterior-full.jpg';
 
 
 const PrivateJet = () => {
@@ -66,7 +66,7 @@ const PrivateJet = () => {
         {/* Hero */}
         <section className="relative min-h-[90vh] flex items-center pt-32 pb-20 overflow-hidden">
           <div className="absolute inset-0 z-0">
-            <img src={jetHero.url} alt="Luxury private jet interior" fetchPriority="high" width={1920} height={1440} className="w-full h-full object-cover" />
+            <img src={jetHero} alt="Luxury private jet interior" fetchPriority="high" width={1920} height={1440} className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/70 to-foreground/30" />
           </div>
 
@@ -211,14 +211,14 @@ const PrivateJet = () => {
                 <span className="text-primary">TNT Difference</span>
               </h2>
               <p className="text-muted-foreground text-lg">
-                Real stock photography illustrating aircraft care, not photographs of completed TNT projects.
+                Illustrative imagery of aircraft care, not photographs of completed TNT projects.
               </p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-6">
               <div className="relative rounded-2xl overflow-hidden shadow-elevated group">
                 <img
-                  src={jetAfter1.url}
+                  src={jetAfter1}
                   alt="Refreshed private jet cabin interior"
                   loading="lazy"
                   width={1024}
@@ -231,7 +231,7 @@ const PrivateJet = () => {
               </div>
               <div className="relative rounded-2xl overflow-hidden shadow-elevated group">
                 <img
-                  src={jetAfter2.url}
+                  src={jetAfter2}
                   alt="Polished private jet exterior"
                   loading="lazy"
                   width={1024}
@@ -244,20 +244,20 @@ const PrivateJet = () => {
               </div>
               <div className="relative rounded-2xl overflow-hidden shadow-elevated group">
                 <img
-                  src={jetGalley.url}
-                  alt="Private jet leather seating and wood trim"
+                  src={jetGalley}
+                  alt="Sanitized private jet galley"
                   loading="lazy"
                   width={1024}
                   height={1024}
                   className="w-full h-80 object-cover"
                 />
                 <div className="absolute bottom-4 left-4 bg-foreground/80 backdrop-blur-xs text-primary-foreground px-4 py-1.5 rounded-full text-sm font-semibold">
-                  Leather & Wood Care
+                  Galley & Lavatory Sanitization
                 </div>
               </div>
               <div className="relative rounded-2xl overflow-hidden shadow-elevated group">
                 <img
-                  src={jetExteriorFull.url}
+                  src={jetExteriorFull}
                   alt="Detailed private jet fuselage on tarmac"
                   loading="lazy"
                   width={1024}

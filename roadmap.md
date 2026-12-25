@@ -1,7 +1,9 @@
 # Roadmap
+- [x] Restore original website pictures while keeping the streamlined opening
+- [x] Condense the homepage opening around customer benefits, services and scheduling
+- [x] Verify the shorter opening, scheduling link and search-readable content
 - [x] Review website photos and replace the most artificial-looking images with real stock photography
 - [x] Check replacement photos on desktop and phone layouts
-- [ ] Replace illustrative photos with TNT team/project photos if supplied by the owner
 - [x] Add one service-and-booking chatbot with private saved history and sign-in
 - [x] Verify AI answers, history restoration, access protection, and phone layout
 - [ ] Complete Google/Lovable sign-in as a real visitor (requires the visitor to sign in; test-account access verified)

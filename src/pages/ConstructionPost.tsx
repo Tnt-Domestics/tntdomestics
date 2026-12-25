@@ -2,7 +2,7 @@ import { HardHat, Sparkles, Shield, Trash2, Droplets, Eye, Wrench, Wind, Layers 
 import ServicePage from '@/components/ServicePage';
 import { constructionFaqs } from '@/content/faqs';
 import hero from '@/assets/construction-hero.jpg';
-import img1 from '@/assets/natural-mirror-cleaning.jpg.asset.json';
+import img1 from '@/assets/construction-1.jpg';
 import img2 from '@/assets/construction-2.jpg';
 import img3 from '@/assets/construction-3.jpg';
 import img4 from '@/assets/construction-4.jpg';
@@ -81,7 +81,7 @@ const ConstructionPost = () => (
     highlightValue="72hr"
     highlightBody="Typical final-clean turnaround for standard commercial and residential builds—faster mobilization available for time-sensitive handovers."
     gallery={[
-      { src: img1.url, alt: 'Gloved hand removing residue from a mirror', label: 'Glass & Finish Detailing' },
+      { src: img1, alt: 'Post-construction cleanup crew removing debris', label: 'Rough & Debris Removal' },
       { src: img2, alt: 'Newly cleaned home interior ready for handover', label: 'Final Polish & Handover' },
       { src: img3, alt: 'Newly finished kitchen after final clean', label: 'Kitchen & Cabinet Detail' },
       { src: img4, alt: 'Freshly cleaned commercial retail buildout', label: 'Commercial Buildout Turnover' },

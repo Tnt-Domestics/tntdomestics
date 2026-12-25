@@ -26,11 +26,11 @@ const About = () => {
               exceptional service is never accidental—it is engineered.
             </p>
             <p className="text-muted-foreground mb-8 leading-relaxed">
-              Since our founding, we have provided meticulous cleaning and sanitizing services 
-              for offices, healthcare facilities, day care centers, construction projects, and 
-              private residences. Our work goes beyond surface-level results; we create clean, 
-              healthy, and professionally maintained environments that support productivity, 
-              safety, and peace of mind.
+              From Alamo Heights, Olmos Park and The Dominion to Austin and West Lake Hills,
+              your home receives a written care plan with products selected for marble, hardwood,
+              natural stone and brass. TNT Domestics also serves California and Hawaii,
+              with residential, commercial, government, post-construction and private aircraft
+              cleaning programs tailored to each property.
             </p>
             
             <div className="space-y-3">
