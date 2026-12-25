@@ -19,7 +19,7 @@ describe('Public search inventory', () => {
     expect(sitemapStaticPaths(router)).toEqual(['/new-public-page/']);
   });
   it('uses recorded page content dates, never sitemap generation time', () => {
-    expect(sitemapEntries(getRouter()).every(entry => entry.lastmod === (['/privacy/', '/accessibility/', '/commercial-cleaning-san-antonio/', '/commercial/'].includes(entry.path) ? '2026-12-25' : '2026-11-24'))).toBe(true);
+    expect(sitemapEntries(getRouter()).every(entry => entry.lastmod === (['/about/', '/privacy/', '/accessibility/', '/commercial-cleaning-san-antonio/', '/commercial/'].includes(entry.path) ? '2026-12-25' : '2026-11-24'))).toBe(true);
     const xml = sitemapXML('https://tntdomestics.com', [{ path: '/', lastmod: '2026-11-24' }, { path: '/book/' }]);
     expect(xml.match(/<lastmod>/g)).toHaveLength(1);
     expect(xml).toContain('<loc>https://tntdomestics.com/book/</loc></url>');
