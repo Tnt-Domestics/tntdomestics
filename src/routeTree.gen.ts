@@ -25,6 +25,7 @@ import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PrivateJetCleaningRouteImport } from './routes/private-jet-cleaning'
 import { Route as ResidentialRouteImport } from './routes/residential'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as SupplyDistributionRouteImport } from './routes/supply-distribution'
 import { Route as ServiceAreasIndexRouteImport } from './routes/service-areas/index'
 import { Route as ServiceAreasAustinRouteImport } from './routes/service-areas/austin'
 import { Route as ServiceAreasCaliforniaRouteImport } from './routes/service-areas/california'
@@ -113,6 +114,11 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SupplyDistributionRoute = SupplyDistributionRouteImport.update({
+  id: '/supply-distribution',
+  path: '/supply-distribution',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServiceAreasIndexRoute = ServiceAreasIndexRouteImport.update({
   id: '/service-areas/',
   path: '/service-areas/',
@@ -162,6 +168,7 @@ export interface FileRoutesByFullPath {
   '/private-jet-cleaning': typeof PrivateJetCleaningRoute
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/supply-distribution': typeof SupplyDistributionRoute
   '/service-areas/austin': typeof ServiceAreasAustinRoute
   '/service-areas/california': typeof ServiceAreasCaliforniaRoute
   '/service-areas/hawaii': typeof ServiceAreasHawaiiRoute
@@ -186,6 +193,7 @@ export interface FileRoutesByTo {
   '/private-jet-cleaning': typeof PrivateJetCleaningRoute
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/supply-distribution': typeof SupplyDistributionRoute
   '/service-areas/austin': typeof ServiceAreasAustinRoute
   '/service-areas/california': typeof ServiceAreasCaliforniaRoute
   '/service-areas/hawaii': typeof ServiceAreasHawaiiRoute
@@ -211,6 +219,7 @@ export interface FileRoutesById {
   '/private-jet-cleaning': typeof PrivateJetCleaningRoute
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
+  '/supply-distribution': typeof SupplyDistributionRoute
   '/service-areas/austin': typeof ServiceAreasAustinRoute
   '/service-areas/california': typeof ServiceAreasCaliforniaRoute
   '/service-areas/hawaii': typeof ServiceAreasHawaiiRoute
@@ -237,6 +246,7 @@ export interface FileRouteTypes {
     | '/private-jet-cleaning'
     | '/residential'
     | '/sitemap.xml'
+    | '/supply-distribution'
     | '/service-areas/austin'
     | '/service-areas/california'
     | '/service-areas/hawaii'
@@ -261,6 +271,7 @@ export interface FileRouteTypes {
     | '/private-jet-cleaning'
     | '/residential'
     | '/sitemap.xml'
+    | '/supply-distribution'
     | '/service-areas/austin'
     | '/service-areas/california'
     | '/service-areas/hawaii'
@@ -285,6 +296,7 @@ export interface FileRouteTypes {
     | '/private-jet-cleaning'
     | '/residential'
     | '/sitemap.xml'
+    | '/supply-distribution'
     | '/service-areas/austin'
     | '/service-areas/california'
     | '/service-areas/hawaii'
@@ -310,6 +322,7 @@ export interface RootRouteChildren {
   PrivateJetCleaningRoute: typeof PrivateJetCleaningRoute
   ResidentialRoute: typeof ResidentialRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
+  SupplyDistributionRoute: typeof SupplyDistributionRoute
   ServiceAreasAustinRoute: typeof ServiceAreasAustinRoute
   ServiceAreasCaliforniaRoute: typeof ServiceAreasCaliforniaRoute
   ServiceAreasHawaiiRoute: typeof ServiceAreasHawaiiRoute
@@ -432,6 +445,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/supply-distribution': {
+      id: '/supply-distribution'
+      path: '/supply-distribution'
+      fullPath: '/supply-distribution'
+      preLoaderRoute: typeof SupplyDistributionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/service-areas/': {
       id: '/service-areas/'
       path: '/service-areas'
@@ -494,6 +514,7 @@ const rootRouteChildren: RootRouteChildren = {
   PrivateJetCleaningRoute: PrivateJetCleaningRoute,
   ResidentialRoute: ResidentialRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
+  SupplyDistributionRoute: SupplyDistributionRoute,
   ServiceAreasAustinRoute: ServiceAreasAustinRoute,
   ServiceAreasCaliforniaRoute: ServiceAreasCaliforniaRoute,
   ServiceAreasHawaiiRoute: ServiceAreasHawaiiRoute,
