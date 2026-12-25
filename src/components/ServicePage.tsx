@@ -217,11 +217,12 @@ const ServicePage = ({
           <div className="container-wide mx-auto">
             <div className="text-center max-w-3xl mx-auto mb-16">
               <span className="text-primary font-semibold text-sm uppercase tracking-wider mb-4 block">
-                Our Work
+                Service Gallery
               </span>
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-                See the <span className="text-primary">TNT Difference</span>
+                Spaces &amp; Surfaces <span className="text-primary">We Care For</span>
               </h2>
+              <p className="text-muted-foreground">Illustrative imagery of service settings, not photographs of completed TNT projects.</p>
             </div>
 
             <div className="grid md:grid-cols-2 gap-6">

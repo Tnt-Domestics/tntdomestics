@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import ContentPage from "@/components/ContentPage";
 import { pageHead } from "@/lib/seo";
 import { governmentFaqs } from "@/content/faqs";
-import hero from "@/assets/commercial-2.jpg";
+import hero from "@/assets/natural-mirror-cleaning.jpg.asset.json";
 
 export const Route = createFileRoute("/government-cleaning")({
   staticData: { sitemap: true, sitemapLastmod: "2026-11-24" },
@@ -15,8 +15,8 @@ function Page() {
     <ContentPage
       service="government"
       eyebrow="Government Contracting"
-      heroImage={hero}
-      heroImageAlt="Uniformed cleaner in a public building lobby"
+      heroImage={hero.url}
+      heroImageAlt="Gloved hand cleaning a mirror with a sponge"
       h1="Government Facility Cleaning Contractor — HUB, MBE & WBE Certified"
       answer="TNT Domestics is a SAM-registered janitorial contractor (UEI Z11EBUHZY3U5) certified as a HUB, MBE, WBE, SBE and AABE business. We perform cleaning for government offices and public facilities under NAICS 561720 (Janitorial Services) and 562119 (Other Waste Collection), and can serve as a prime contractor or subcontractor to help primes meet diversity goals."
       listHeadline="Janitorial Scopes for Public Facilities"

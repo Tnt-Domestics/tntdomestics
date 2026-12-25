@@ -4,7 +4,7 @@ import { Link } from '@tanstack/react-router';
 import { commercialFaqs } from '@/content/faqs';
 import hero from '@/assets/commercial-hero.jpg';
 import img1 from '@/assets/commercial-1.jpg';
-import img2 from '@/assets/commercial-2.jpg';
+import img2 from '@/assets/natural-mirror-cleaning.jpg.asset.json';
 import img3 from '@/assets/commercial-3.jpg';
 import img4 from '@/assets/commercial-4.jpg';
 
@@ -83,7 +83,7 @@ const Commercial = () => (
     highlightBody="Day porter, evening, and overnight coverage designed around your facility's operating hours, security posture, and access requirements."
     gallery={[
       { src: img1, alt: 'Clean open-plan office', label: 'Office & Workspace Care' },
-      { src: img2, alt: 'Uniformed cleaner in commercial lobby', label: 'Lobby & Common Areas' },
+      { src: img2.url, alt: 'Gloved hand cleaning a mirror with a sponge', label: 'Glass & Surface Care' },
       { src: img3, alt: 'Spotless executive conference room', label: 'Boardrooms & Executive Suites' },
       { src: img4, alt: 'Sanitized medical exam room', label: 'Healthcare & Clinical Spaces' },
     ]}

@@ -1,7 +1,7 @@
 import { Home, Sparkles, Shield, Gem, Key, Calendar, Leaf, Shirt, Wine } from 'lucide-react';
 import ServicePage from '@/components/ServicePage';
 import { residentialFaqs } from '@/content/faqs';
-import hero from '@/assets/residential-hero.jpg';
+import hero from '@/assets/natural-living-room.jpg.asset.json';
 import img1 from '@/assets/residential-1.jpg';
 import img2 from '@/assets/residential-2.jpg';
 import img3 from '@/assets/residential-3.jpg';
@@ -13,7 +13,7 @@ const Residential = () => (
       service="residential"
     eyebrow="Luxury Residential Division"
     badgeIcon={Home}
-    heroImage={hero}
+    heroImage={hero.url}
     heroImageAlt="Luxury residential living room"
     title="Luxury House Cleaning & Estate Housekeeping"
     titleAccent=""

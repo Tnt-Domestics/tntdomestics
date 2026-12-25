@@ -1,7 +1,7 @@
 import { Link } from '@tanstack/react-router';
 import { ArrowRight, Phone, Shield, Star, Award } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import heroImage from '@/assets/hero-bg.jpg';
+import heroImage from '@/assets/natural-living-room.jpg.asset.json';
 
 const Hero = () => {
   return (
@@ -9,7 +9,10 @@ const Hero = () => {
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src={heroImage}
+          src={heroImage.url}
+          fetchPriority="high"
+          width={1920}
+          height={1234}
           alt=""
           className="w-full h-full object-cover"
         />
