@@ -1,6 +1,7 @@
 # Roadmap
-- [ ] Add one service-and-booking chatbot with private saved history and sign-in
-- [ ] Verify AI answers, history restoration, access protection, and phone layout
+- [x] Add one service-and-booking chatbot with private saved history and sign-in
+- [x] Verify AI answers, history restoration, access protection, and phone layout
+- [ ] Complete Google/Lovable sign-in as a real visitor (requires the visitor to sign in; test-account access verified)
 - [x] Add a San Antonio commercial-cleaning supporting page and link from the existing commercial page
 - [x] Verify page navigation, consultation links, metadata and search inventory
 - [x] Create a new luxury home photo and use it for the homepage and shared-link thumbnail
