@@ -6,6 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FaqSection, { type Faq } from '@/components/FaqSection';
 import type { ReactNode } from 'react';
+import ServiceJourney from '@/components/ServiceJourney';
 
 
 export type ServiceItem = {
@@ -91,7 +92,7 @@ const ServicePage = ({
         {/* Hero */}
         <section className="relative min-h-[90vh] flex items-center pt-32 pb-20 overflow-hidden">
           <div className="absolute inset-0 z-0">
-            <img src={heroImage} alt={heroImageAlt} className="w-full h-full object-cover" />
+            <img src={heroImage} alt={heroImageAlt} fetchPriority="high" width={1920} height={1080} className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-r from-foreground/90 via-foreground/70 to-foreground/30" />
           </div>
 
@@ -228,6 +229,8 @@ const ServicePage = ({
                     src={item.src}
                     alt={item.alt}
                     loading="lazy"
+                    width={1024}
+                    height={1024}
                     className="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute bottom-4 left-4 bg-foreground/80 backdrop-blur-xs text-primary-foreground px-4 py-1.5 rounded-full text-sm font-semibold">
@@ -240,6 +243,7 @@ const ServicePage = ({
         </section>
 
         {faqs && faqs.length > 0 && <FaqSection faqs={faqs} />}
+        {service && <ServiceJourney service={service} ctaLabel={ctaLabel} />}
 
         {/* CTA */}
         <section className="section-padding bg-gradient-to-br from-primary to-teal-700 text-primary-foreground relative overflow-hidden">

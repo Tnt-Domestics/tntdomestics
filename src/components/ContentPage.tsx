@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FaqSection, { type Faq } from '@/components/FaqSection';
+import ServiceJourney from '@/components/ServiceJourney';
 
 export type ListItem = { title: string; description?: string };
 
@@ -88,6 +89,7 @@ const ContentPage = ({
       {children}
 
       <FaqSection faqs={faqs} />
+      {service && <ServiceJourney service={service} ctaLabel={ctaLabel} />}
 
       <section className="section-padding bg-linear-to-br from-primary to-teal-700 text-primary-foreground">
         <div className="container-narrow mx-auto text-center">

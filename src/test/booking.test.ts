@@ -17,6 +17,7 @@ describe("booking form", () => {
   it("requires a preferred contact method", () => expect(validateBooking({ ...ok, preferred_contact_method: "" }, "2026-11-24").preferred_contact_method).toBeTruthy());
   it.each(["Phone call", "Text", "Email"])("accepts %s as a contact method", (method) => expect(validateBooking({ ...ok, preferred_contact_method: method }, "2026-11-24")).toEqual({}));
   it("accepts second-home care", () => expect(validateBooking({ ...ok, service: "second-home" }, "2026-11-24")).toEqual({}));
+  it("accepts supply distribution requests", () => expect(validateBooking({ ...ok, service: "supply" }, "2026-11-24")).toEqual({}));
   it("allows referral details to be omitted", () => expect(validateBooking({ ...ok, referral_source: "Referral from a friend or client", referred_by: "" }, "2026-11-24")).toEqual({}));
   it("splits first and last name", () => expect(splitName(" Jane Q Doe ")).toEqual({ first_name: "Jane", last_name: "Q Doe" }));
 });

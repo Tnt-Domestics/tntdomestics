@@ -96,6 +96,7 @@ const Commercial = () => (
         <h2 className="text-3xl font-bold text-foreground mb-4">Planning commercial cleaning in San Antonio?</h2>
         <p className="text-lg text-muted-foreground mb-6">Explore how office and clinic cleaning, janitorial schedules, day porter support and floor care fit into a scoped program for your San Antonio facility.</p>
         <Link to="/commercial-cleaning-san-antonio/" className="text-primary font-semibold underline underline-offset-4">Explore San Antonio commercial cleaning services</Link>
+        <p className="mt-6 text-muted-foreground">Requesting a scope for a public facility? <Link to="/government-cleaning/" className="text-primary font-semibold underline underline-offset-4">Explore government facility cleaning and request a proposal</Link>.</p>
       </div>
     </section>
   </ServicePage>

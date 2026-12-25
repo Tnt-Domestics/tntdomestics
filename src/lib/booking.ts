@@ -7,6 +7,7 @@ export const SERVICES = [
   { value: "commercial", label: "Commercial Cleaning" },
   { value: "government", label: "Government Facility Cleaning" },
   { value: "aviation", label: "Private Aircraft Cleaning" },
+  { value: "supply", label: "Supply Distribution & Inventory" },
   { value: "other", label: "Other" },
 ] as const;
 

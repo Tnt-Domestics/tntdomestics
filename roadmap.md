@@ -27,3 +27,7 @@
 - [x] Cookie banner (asks only where required), Cookie settings footer link, privacy policy page
 
 - [x] Replace discreet and discerning throughout the site and verify updated pages
+
+- [x] Make every homepage service box clickable, leading to its picture-led service page
+- [x] Add service-specific booking steps and a supply distribution page
+- [x] Verify all box-to-page-to-booking journeys on desktop and phone

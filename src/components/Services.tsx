@@ -8,36 +8,42 @@ import {
 } from 'lucide-react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
+import { Link } from '@tanstack/react-router';
 
 const Services = () => {
   const services = [
     {
       icon: HardHat,
       title: 'Post-Construction & Renovation Cleaning',
+      to: '/post-construction/' as const,
       description: 'Precision preparation of newly built or renovated spaces, ensuring readiness for occupancy.',
       features: ['Debris removal', 'Deep surface cleaning', 'Final polish preparation'],
     },
     {
       icon: Building2,
       title: 'Government & Commercial Cleaning',
+      to: '/commercial/' as const,
       description: 'Office buildings, healthcare environments, and professional facilities serviced with consistency, accountability, and compliance in mind.',
       features: ['Regulatory compliance', 'Scheduled maintenance', 'Quality documentation'],
     },
     {
       icon: Home,
       title: 'Luxury Residential Cleaning',
+      to: '/residential/' as const,
       description: 'Customized cleaning services delivered under contractual agreements, designed for homeowners who expect discretion, detail, and trust.',
       features: ['Personalized service plans', 'Vetted professionals', 'Professional service'],
     },
     {
       icon: Truck,
       title: 'Move-In / Move-Out Cleaning',
+      to: '/move-in-move-out/' as const,
       description: 'Tailored service plans aligned with property standards and client expectations for smooth transitions.',
       features: ['Deep cleaning', 'Property-ready finish', 'Inspection support'],
     },
     {
       icon: Package,
       title: 'Supply Distribution & Inventory',
+      to: '/supply-distribution/' as const,
       description: 'Reliable sourcing and management to support operational continuity for your facility.',
       features: ['Quality products', 'Inventory tracking', 'Timely delivery'],
     },
@@ -64,9 +70,9 @@ const Services = () => {
         {/* Services Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((service, index) => (
-            <Card 
-              key={index} 
-              className="group bg-card border-border/50 hover:border-primary/30 hover:shadow-elevated transition-all duration-300 hover-lift"
+            <Link key={index} to={service.to} aria-label={service.title} className="group block rounded-xl">
+            <Card
+              className="h-full bg-card border-border/50 group-hover:border-primary/30 group-hover:shadow-elevated transition-all duration-300 hover-lift"
             >
               <CardHeader>
                 <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary/20 transition-colors">
@@ -88,8 +94,10 @@ const Services = () => {
                     </li>
                   ))}
                 </ul>
+                <span className="mt-6 inline-flex items-center gap-2 text-primary font-semibold">Explore service &amp; request a quote <ArrowRight aria-hidden="true" className="w-4 h-4" /></span>
               </CardContent>
             </Card>
+            </Link>
           ))}
 
           {/* CTA Card */}
@@ -100,9 +108,11 @@ const Services = () => {
                 We work with you to develop tailored cleaning programs that meet your 
                 specific requirements and standards.
               </p>
-              <Button variant="secondary" className="group">
+              <Button variant="secondary" className="group" asChild>
+                <Link to="/book/">
                 Get in Touch
                 <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
+                </Link>
               </Button>
             </CardContent>
           </Card>
