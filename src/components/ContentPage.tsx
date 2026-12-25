@@ -37,7 +37,7 @@ const ContentPage = ({
     <main id="main-content">
       <section className="relative min-h-[70vh] flex items-center pt-32 pb-20 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src={heroImage} alt={heroImageAlt} className="w-full h-full object-cover" />
+          <img src={heroImage} alt={heroImageAlt} fetchPriority="high" width={1920} height={1080} className="w-full h-full object-cover" />
           <div className="absolute inset-0 bg-linear-to-r from-foreground/90 via-foreground/75 to-foreground/40" />
         </div>
         <div className="container-wide mx-auto px-6 relative z-10">

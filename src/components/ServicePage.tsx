@@ -5,6 +5,7 @@ import { Link } from '@tanstack/react-router';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FaqSection, { type Faq } from '@/components/FaqSection';
+import type { ReactNode } from 'react';
 
 
 export type ServiceItem = {
@@ -49,6 +50,7 @@ type Props = {
   ctaBody: string;
   ctaLabel?: string;
   faqs?: Faq[];
+  children?: ReactNode;
 };
 
 const ServicePage = ({
@@ -80,6 +82,7 @@ const ServicePage = ({
   ctaBody,
   ctaLabel = 'Request a Quote',
   faqs,
+  children,
 }: Props) => {
   return (
     <div className="min-h-screen bg-background">
@@ -135,6 +138,8 @@ const ServicePage = ({
             <p className="text-muted-foreground text-lg leading-relaxed">{intro}</p>
           </div>
         </section>
+
+        {children}
 
         {/* Services */}
         <section className="section-padding bg-muted/30">

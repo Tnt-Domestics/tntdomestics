@@ -15,6 +15,7 @@ import { Route as AccessibilityRouteImport } from './routes/accessibility'
 import { Route as AviationRouteImport } from './routes/aviation'
 import { Route as BookRouteImport } from './routes/book'
 import { Route as CommercialRouteImport } from './routes/commercial'
+import { Route as CommercialCleaningSanAntonioRouteImport } from './routes/commercial-cleaning-san-antonio'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FaqRouteImport } from './routes/faq'
 import { Route as GovernmentCleaningRouteImport } from './routes/government-cleaning'
@@ -61,6 +62,12 @@ const CommercialRoute = CommercialRouteImport.update({
   path: '/commercial',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CommercialCleaningSanAntonioRoute =
+  CommercialCleaningSanAntonioRouteImport.update({
+    id: '/commercial-cleaning-san-antonio',
+    path: '/commercial-cleaning-san-antonio',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -145,6 +152,7 @@ export interface FileRoutesByFullPath {
   '/aviation': typeof AviationRoute
   '/book': typeof BookRoute
   '/commercial': typeof CommercialRoute
+  '/commercial-cleaning-san-antonio': typeof CommercialCleaningSanAntonioRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
   '/government-cleaning': typeof GovernmentCleaningRoute
@@ -168,6 +176,7 @@ export interface FileRoutesByTo {
   '/aviation': typeof AviationRoute
   '/book': typeof BookRoute
   '/commercial': typeof CommercialRoute
+  '/commercial-cleaning-san-antonio': typeof CommercialCleaningSanAntonioRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
   '/government-cleaning': typeof GovernmentCleaningRoute
@@ -192,6 +201,7 @@ export interface FileRoutesById {
   '/aviation': typeof AviationRoute
   '/book': typeof BookRoute
   '/commercial': typeof CommercialRoute
+  '/commercial-cleaning-san-antonio': typeof CommercialCleaningSanAntonioRoute
   '/contact': typeof ContactRoute
   '/faq': typeof FaqRoute
   '/government-cleaning': typeof GovernmentCleaningRoute
@@ -217,6 +227,7 @@ export interface FileRouteTypes {
     | '/aviation'
     | '/book'
     | '/commercial'
+    | '/commercial-cleaning-san-antonio'
     | '/contact'
     | '/faq'
     | '/government-cleaning'
@@ -240,6 +251,7 @@ export interface FileRouteTypes {
     | '/aviation'
     | '/book'
     | '/commercial'
+    | '/commercial-cleaning-san-antonio'
     | '/contact'
     | '/faq'
     | '/government-cleaning'
@@ -263,6 +275,7 @@ export interface FileRouteTypes {
     | '/aviation'
     | '/book'
     | '/commercial'
+    | '/commercial-cleaning-san-antonio'
     | '/contact'
     | '/faq'
     | '/government-cleaning'
@@ -287,6 +300,7 @@ export interface RootRouteChildren {
   AviationRoute: typeof AviationRoute
   BookRoute: typeof BookRoute
   CommercialRoute: typeof CommercialRoute
+  CommercialCleaningSanAntonioRoute: typeof CommercialCleaningSanAntonioRoute
   ContactRoute: typeof ContactRoute
   FaqRoute: typeof FaqRoute
   GovernmentCleaningRoute: typeof GovernmentCleaningRoute
@@ -346,6 +360,13 @@ declare module '@tanstack/react-router' {
       path: '/commercial'
       fullPath: '/commercial'
       preLoaderRoute: typeof CommercialRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-cleaning-san-antonio': {
+      id: '/commercial-cleaning-san-antonio'
+      path: '/commercial-cleaning-san-antonio'
+      fullPath: '/commercial-cleaning-san-antonio'
+      preLoaderRoute: typeof CommercialCleaningSanAntonioRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -463,6 +484,7 @@ const rootRouteChildren: RootRouteChildren = {
   AviationRoute: AviationRoute,
   BookRoute: BookRoute,
   CommercialRoute: CommercialRoute,
+  CommercialCleaningSanAntonioRoute: CommercialCleaningSanAntonioRoute,
   ContactRoute: ContactRoute,
   FaqRoute: FaqRoute,
   GovernmentCleaningRoute: GovernmentCleaningRoute,

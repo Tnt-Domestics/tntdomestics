@@ -1,5 +1,6 @@
 import { Building2, Sparkles, Shield, ClipboardCheck, Users, FileCheck, Calendar, Recycle, Wind } from 'lucide-react';
 import ServicePage from '@/components/ServicePage';
+import { Link } from '@tanstack/react-router';
 import { commercialFaqs } from '@/content/faqs';
 import hero from '@/assets/commercial-hero.jpg';
 import img1 from '@/assets/commercial-1.jpg';
@@ -89,7 +90,15 @@ const Commercial = () => (
     ctaHeadline="Ready to Contract with TNT?"
     faqs={commercialFaqs}
     ctaBody="Request a scoped proposal for your facility, contract, or multi-site portfolio."
-  />
+  >
+    <section className="section-padding bg-muted/30">
+      <div className="container-narrow mx-auto">
+        <h2 className="text-3xl font-bold text-foreground mb-4">Planning commercial cleaning in San Antonio?</h2>
+        <p className="text-lg text-muted-foreground mb-6">Explore how office and clinic cleaning, janitorial schedules, day porter support and floor care fit into a scoped program for your San Antonio facility.</p>
+        <Link to="/commercial-cleaning-san-antonio/" className="text-primary font-semibold underline underline-offset-4">Explore San Antonio commercial cleaning services</Link>
+      </div>
+    </section>
+  </ServicePage>
 );
 
 export default Commercial;
