@@ -19,7 +19,7 @@ import CookieConsent, { CookieSettingsLink } from "@/components/CookieConsent";
 import consentDefaults from "@/lib/consent-defaults.js?raw";
 import appCss from "../styles.css?url";
 
-const SITE_TITLE = "Page Not Found | TNT Domestics";
+const SITE_TITLE = "TNT Domestics | Residential, Commercial & Government Cleaning";
 const SITE_DESCRIPTION =
   "TNT Domestics delivers professional cleaning solutions for government facilities, commercial environments, and luxury residences across Texas, California, and Hawaii. MBE/WBE/HUB Certified.";
 
@@ -29,16 +29,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: SITE_TITLE },
+      { title: matches.every(match => match.routeId === "__root__") ? "Page Not Found | TNT Domestics" : SITE_TITLE },
       { name: "description", content: SITE_DESCRIPTION },
       { name: "author", content: "TNT Domestics" },
       ...(matches.every(match => match.routeId === "__root__") ? [{ name: "robots", content: "noindex" }] : []),
       { property: "og:type", content: "website" },
-      { property: "og:title", content: SITE_TITLE },
+      { property: "og:title", content: matches.every(match => match.routeId === "__root__") ? "Page Not Found | TNT Domestics" : SITE_TITLE },
       { property: "og:description", content: SITE_DESCRIPTION },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@TNTDomestics" },
-      { name: "twitter:title", content: SITE_TITLE },
+      { name: "twitter:title", content: matches.every(match => match.routeId === "__root__") ? "Page Not Found | TNT Domestics" : SITE_TITLE },
       { name: "twitter:description", content: SITE_DESCRIPTION },
     ],
     links: [
