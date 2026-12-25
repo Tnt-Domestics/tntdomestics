@@ -20,3 +20,6 @@
 - [x] Verify updated pages and consultation thank-you state without altering submission logic
 
 - [x] Fix homepage quote button blocked by decorative layer on mobile; verify related service-page layers
+
+- [x] Accessibility: fix contrast, unnamed buttons, landmarks, skip link, focus and reduced motion on all pages
+- [x] Cookie banner (asks only where required), Cookie settings footer link, privacy policy page

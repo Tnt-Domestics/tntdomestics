@@ -15,8 +15,8 @@ export const Route = createFileRoute("/contact")({
 function Page() {
   return (
     <div className="min-h-screen bg-background">
-      <Header />
-      <main className="pt-36">
+      <Header overlay={false} />
+      <main id="main-content" className="pt-36">
         <div className="container-narrow mx-auto px-6 text-center">
           <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">Request a Cleaning Quote</h1>
           <p className="text-lg text-muted-foreground">

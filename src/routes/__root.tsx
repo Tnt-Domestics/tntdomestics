@@ -15,6 +15,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { captureAttribution } from "@/lib/booking";
 import { reportLovableError } from "@/lib/lovable-error-reporting";
 import NotFound from "@/pages/NotFound";
+import CookieConsent, { CookieSettingsLink } from "@/components/CookieConsent";
+import consentDefaults from "@/lib/consent-defaults.js?raw";
 import appCss from "../styles.css?url";
 
 const SITE_TITLE = "Page Not Found | TNT Domestics";
@@ -50,11 +52,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
     ],
     scripts: [
-      { src: "https://www.googletagmanager.com/gtm.js?id=GTM-PJNS78KT", async: true },
-      {
-        children:
-          "window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());",
-      },
+      // Consent defaults must stay first, and tags load with defer so they run after them.
+      { children: consentDefaults },
+      { children: "gtag('js', new Date());" },
+      { src: "https://www.googletagmanager.com/gtm.js?id=GTM-PJNS78KT", defer: true },
     ],
   }),
   shellComponent: RootShell,
@@ -85,7 +86,10 @@ function RootComponent() {
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <Outlet />
+        <div data-site-content>
+          <Outlet />
+        </div>
+        <CookieConsent />
       </TooltipProvider>
     </QueryClientProvider>
   );
@@ -100,7 +104,8 @@ function RootError({ error, reset }: ErrorComponentProps) {
   }, [error]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-6 text-foreground">
+    <>
+    <main data-site-content className="flex min-h-screen items-center justify-center bg-background px-6 text-foreground">
       <div className="max-w-md text-center">
         <h1 className="mb-3 text-3xl font-bold">This page didn't load</h1>
         <p className="mb-6 text-muted-foreground">Something went wrong on our end. Please try again.</p>
@@ -122,7 +127,12 @@ function RootError({ error, reset }: ErrorComponentProps) {
             Go home
           </Link>
         </div>
+        <p className="mt-8 text-sm text-muted-foreground">
+          <CookieSettingsLink className="underline underline-offset-2" />
+        </p>
       </div>
-    </div>
+    </main>
+    <CookieConsent />
+    </>
   );
 }

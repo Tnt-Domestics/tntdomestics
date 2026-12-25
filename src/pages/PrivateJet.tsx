@@ -61,7 +61,7 @@ const PrivateJet = () => {
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="relative min-h-[90vh] flex items-center pt-32 pb-20 overflow-hidden">
           <div className="absolute inset-0 z-0">
@@ -74,7 +74,7 @@ const PrivateJet = () => {
           <div className="container-wide mx-auto px-6 relative z-10">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-xs border border-primary/30 rounded-full px-4 py-2 mb-6 animate-fade-in">
-                <Plane className="w-4 h-4 text-primary" />
+                <Plane className="w-4 h-4 text-primary-bright" />
                 <span className="text-sm font-medium text-primary-foreground">Aviation Cleaning Division</span>
               </div>
 
@@ -86,7 +86,7 @@ const PrivateJet = () => {
                 TNT Domestics' aviation division cleans private and charter aircraft for owners, operators and corporate flight departments in San Antonio and across Texas. Services include cabin interior detailing, sanitization of galleys and lavatories, window care, exterior wash and polish, and quick post-charter turnarounds using aviation-approved products.
               </p>
 
-              <p className="text-xl text-primary font-semibold mb-8 animate-fade-in-up animation-delay-300">
+              <p className="text-xl text-primary-bright font-semibold mb-8 animate-fade-in-up animation-delay-300">
                 Hangar-ready. Flight-ready. Principal-ready.
               </p>
 
@@ -186,7 +186,7 @@ const PrivateJet = () => {
                   <Clock className="w-10 h-10 mb-4" />
                   <p className="text-4xl font-bold mb-2">24/7</p>
                   <p className="text-xl font-semibold mb-4">On-Call Availability</p>
-                  <p className="text-primary-foreground/80">
+                  <p className="text-primary-foreground/90">
                     Aviation doesn't stop for business hours. Neither do we. Reach us for
                     unscheduled turnovers, AOG cleaning support, and last-minute charter prep.
                   </p>
@@ -279,7 +279,7 @@ const PrivateJet = () => {
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
               Give Your Aircraft the Care It Deserves
             </h2>
-            <p className="text-xl text-primary-foreground/80 mb-8">
+            <p className="text-xl text-primary-foreground/90 mb-8">
               Speak with our aviation team about a service program tailored to your fleet, hangar,
               or single aircraft.
             </p>

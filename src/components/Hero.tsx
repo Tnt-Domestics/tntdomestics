@@ -25,7 +25,7 @@ const Hero = () => {
         <div className="max-w-3xl">
           {/* Badge */}
           <div className="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-xs border border-primary/30 rounded-full px-4 py-2 mb-6 animate-fade-in">
-            <Shield className="w-4 h-4 text-primary" />
+            <Shield className="w-4 h-4 text-primary-bright" />
             <span className="text-sm font-medium text-primary-foreground">Certified Government Contractor</span>
           </div>
 
@@ -72,7 +72,7 @@ const Hero = () => {
           </div>
 
           {/* Tagline */}
-          <p className="text-xl text-primary font-semibold mb-8 animate-fade-in-up animation-delay-300">
+          <p className="text-xl text-primary-bright font-semibold mb-8 animate-fade-in-up animation-delay-300">
             Discreet. Reliable. Impeccable.
           </p>
 

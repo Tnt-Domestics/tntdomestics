@@ -1,5 +1,6 @@
 import { Link } from '@tanstack/react-router';
 import logo from '@/assets/logo.png';
+import { CookieSettingsLink } from '@/components/CookieConsent';
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -32,7 +33,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-4">
-              <img src={logo} alt="TNT Domestics" className="h-12 w-12 object-contain" />
+              <img src={logo} alt="" className="h-12 w-12 object-contain" />
               <div>
                 <span className="block text-lg font-bold leading-tight">TNT Domestics</span>
                 <span className="text-xs text-primary-foreground/60">Professional Cleaning Services</span>
@@ -49,7 +50,7 @@ const Footer = () => {
             <ul className="space-y-2">
               {quickLinks.map((link) => (
                 <li key={link.label}>
-                  <Link to={link.href} className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">
+                  <Link to={link.href} className="text-primary-foreground/70 hover:text-primary-bright transition-colors text-sm">
                     {link.label}
                   </Link>
                 </li>
@@ -63,7 +64,7 @@ const Footer = () => {
             <ul className="space-y-2">
               {services.map((service) => (
                 <li key={service.href}>
-                  <Link to={service.href} className="text-primary-foreground/70 hover:text-primary transition-colors text-sm">
+                  <Link to={service.href} className="text-primary-foreground/70 hover:text-primary-bright transition-colors text-sm">
                     {service.label}
                   </Link>
                 </li>
@@ -77,12 +78,12 @@ const Footer = () => {
             <div className="space-y-2 text-sm text-primary-foreground/70">
               <p>Tara Sydnor, Project Manager</p>
               <p>
-                <a href="tel:830-500-5791" className="hover:text-primary transition-colors">
+                <a href="tel:830-500-5791" className="hover:text-primary-bright transition-colors">
                   830-500-5791
                 </a>
               </p>
               <p>
-                <a href="mailto:management@tntdomestics.com" className="hover:text-primary transition-colors">
+                <a href="mailto:management@tntdomestics.com" className="hover:text-primary-bright transition-colors">
                   Email Us
                 </a>
               </p>
@@ -92,7 +93,7 @@ const Footer = () => {
                   href="https://share.google/P3jgf95vI4NxFNOHB"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="hover:text-primary transition-colors"
+                  className="hover:text-primary-bright transition-colors"
                 >
                   Google Reviews
                 </a>
@@ -117,10 +118,15 @@ const Footer = () => {
 
         {/* Copyright */}
         <div className="border-t border-primary-foreground/10 pt-8 text-center">
-          <p className="text-sm text-primary-foreground/50">
+          <ul className="mb-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-primary-foreground/70">
+            <li><Link to="/privacy/" className="hover:text-primary-bright transition-colors">Privacy Policy</Link></li>
+            <li><Link to="/accessibility/" className="hover:text-primary-bright transition-colors">Accessibility</Link></li>
+            <li><CookieSettingsLink className="hover:text-primary-bright transition-colors" /></li>
+          </ul>
+          <p className="text-sm text-primary-foreground/70">
             © {currentYear} TNT Domestics. All rights reserved.
           </p>
-          <p className="text-xs text-primary-foreground/40 mt-2">
+          <p className="text-xs text-primary-foreground/70 mt-2">
             UEI: Z11EBUHZY3U5 | NAICS: 561720, 562119
           </p>
         </div>

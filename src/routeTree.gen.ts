@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AccessibilityRouteImport } from './routes/accessibility'
 import { Route as AviationRouteImport } from './routes/aviation'
 import { Route as BookRouteImport } from './routes/book'
 import { Route as CommercialRouteImport } from './routes/commercial'
@@ -19,6 +20,7 @@ import { Route as FaqRouteImport } from './routes/faq'
 import { Route as GovernmentCleaningRouteImport } from './routes/government-cleaning'
 import { Route as MoveInMoveOutRouteImport } from './routes/move-in-move-out'
 import { Route as PostConstructionRouteImport } from './routes/post-construction'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as PrivateJetCleaningRouteImport } from './routes/private-jet-cleaning'
 import { Route as ResidentialRouteImport } from './routes/residential'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -37,6 +39,11 @@ const IndexRoute = IndexRouteImport.update({
 const AboutRoute = AboutRouteImport.update({
   id: '/about',
   path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AccessibilityRoute = AccessibilityRouteImport.update({
+  id: '/accessibility',
+  path: '/accessibility',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AviationRoute = AviationRouteImport.update({
@@ -77,6 +84,11 @@ const MoveInMoveOutRoute = MoveInMoveOutRouteImport.update({
 const PostConstructionRoute = PostConstructionRouteImport.update({
   id: '/post-construction',
   path: '/post-construction',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivateJetCleaningRoute = PrivateJetCleaningRouteImport.update({
@@ -129,6 +141,7 @@ const LovableEmailTransactionalPreviewRoute =
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/accessibility': typeof AccessibilityRoute
   '/aviation': typeof AviationRoute
   '/book': typeof BookRoute
   '/commercial': typeof CommercialRoute
@@ -137,6 +150,7 @@ export interface FileRoutesByFullPath {
   '/government-cleaning': typeof GovernmentCleaningRoute
   '/move-in-move-out': typeof MoveInMoveOutRoute
   '/post-construction': typeof PostConstructionRoute
+  '/privacy': typeof PrivacyRoute
   '/private-jet-cleaning': typeof PrivateJetCleaningRoute
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -150,6 +164,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/accessibility': typeof AccessibilityRoute
   '/aviation': typeof AviationRoute
   '/book': typeof BookRoute
   '/commercial': typeof CommercialRoute
@@ -158,6 +173,7 @@ export interface FileRoutesByTo {
   '/government-cleaning': typeof GovernmentCleaningRoute
   '/move-in-move-out': typeof MoveInMoveOutRoute
   '/post-construction': typeof PostConstructionRoute
+  '/privacy': typeof PrivacyRoute
   '/private-jet-cleaning': typeof PrivateJetCleaningRoute
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -172,6 +188,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/accessibility': typeof AccessibilityRoute
   '/aviation': typeof AviationRoute
   '/book': typeof BookRoute
   '/commercial': typeof CommercialRoute
@@ -180,6 +197,7 @@ export interface FileRoutesById {
   '/government-cleaning': typeof GovernmentCleaningRoute
   '/move-in-move-out': typeof MoveInMoveOutRoute
   '/post-construction': typeof PostConstructionRoute
+  '/privacy': typeof PrivacyRoute
   '/private-jet-cleaning': typeof PrivateJetCleaningRoute
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -195,6 +213,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/about'
+    | '/accessibility'
     | '/aviation'
     | '/book'
     | '/commercial'
@@ -203,6 +222,7 @@ export interface FileRouteTypes {
     | '/government-cleaning'
     | '/move-in-move-out'
     | '/post-construction'
+    | '/privacy'
     | '/private-jet-cleaning'
     | '/residential'
     | '/sitemap.xml'
@@ -216,6 +236,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/about'
+    | '/accessibility'
     | '/aviation'
     | '/book'
     | '/commercial'
@@ -224,6 +245,7 @@ export interface FileRouteTypes {
     | '/government-cleaning'
     | '/move-in-move-out'
     | '/post-construction'
+    | '/privacy'
     | '/private-jet-cleaning'
     | '/residential'
     | '/sitemap.xml'
@@ -237,6 +259,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/about'
+    | '/accessibility'
     | '/aviation'
     | '/book'
     | '/commercial'
@@ -245,6 +268,7 @@ export interface FileRouteTypes {
     | '/government-cleaning'
     | '/move-in-move-out'
     | '/post-construction'
+    | '/privacy'
     | '/private-jet-cleaning'
     | '/residential'
     | '/sitemap.xml'
@@ -259,6 +283,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AccessibilityRoute: typeof AccessibilityRoute
   AviationRoute: typeof AviationRoute
   BookRoute: typeof BookRoute
   CommercialRoute: typeof CommercialRoute
@@ -267,6 +292,7 @@ export interface RootRouteChildren {
   GovernmentCleaningRoute: typeof GovernmentCleaningRoute
   MoveInMoveOutRoute: typeof MoveInMoveOutRoute
   PostConstructionRoute: typeof PostConstructionRoute
+  PrivacyRoute: typeof PrivacyRoute
   PrivateJetCleaningRoute: typeof PrivateJetCleaningRoute
   ResidentialRoute: typeof ResidentialRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -292,6 +318,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/accessibility': {
+      id: '/accessibility'
+      path: '/accessibility'
+      fullPath: '/accessibility'
+      preLoaderRoute: typeof AccessibilityRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/aviation': {
@@ -348,6 +381,13 @@ declare module '@tanstack/react-router' {
       path: '/post-construction'
       fullPath: '/post-construction'
       preLoaderRoute: typeof PostConstructionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/private-jet-cleaning': {
@@ -419,6 +459,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AccessibilityRoute: AccessibilityRoute,
   AviationRoute: AviationRoute,
   BookRoute: BookRoute,
   CommercialRoute: CommercialRoute,
@@ -427,6 +468,7 @@ const rootRouteChildren: RootRouteChildren = {
   GovernmentCleaningRoute: GovernmentCleaningRoute,
   MoveInMoveOutRoute: MoveInMoveOutRoute,
   PostConstructionRoute: PostConstructionRoute,
+  PrivacyRoute: PrivacyRoute,
   PrivateJetCleaningRoute: PrivateJetCleaningRoute,
   ResidentialRoute: ResidentialRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,

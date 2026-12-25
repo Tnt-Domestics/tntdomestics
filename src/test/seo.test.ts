@@ -6,9 +6,9 @@ import { pageGraph, BUSINESS_ID } from '@/lib/structured-data';
 import { homeFaqs } from '@/content/faqs';
 
 describe('Public search inventory', () => {
-  it('lists all 16 canonical public pages with trailing slashes', () => {
+  it('lists all 18 canonical public pages with trailing slashes', () => {
     const paths = sitemapStaticPaths(getRouter());
-    expect(paths).toEqual(['/', '/about/', '/aviation/', '/book/', '/commercial/', '/contact/', '/faq/', '/government-cleaning/', '/move-in-move-out/', '/post-construction/', '/residential/', '/service-areas/', '/service-areas/austin/', '/service-areas/california/', '/service-areas/hawaii/', '/service-areas/san-antonio/']);
+    expect(paths).toEqual(['/', '/about/', '/accessibility/', '/aviation/', '/book/', '/commercial/', '/contact/', '/faq/', '/government-cleaning/', '/move-in-move-out/', '/post-construction/', '/privacy/', '/residential/', '/service-areas/', '/service-areas/austin/', '/service-areas/california/', '/service-areas/hawaii/', '/service-areas/san-antonio/']);
   });
   it('automatically includes a newly declared public route and excludes private subtrees', () => {
     const root = createRootRoute({ staticData: { sitemap: false } });
@@ -19,7 +19,7 @@ describe('Public search inventory', () => {
     expect(sitemapStaticPaths(router)).toEqual(['/new-public-page/']);
   });
   it('uses recorded page content dates, never sitemap generation time', () => {
-    expect(sitemapEntries(getRouter()).every(entry => entry.lastmod === '2026-11-24')).toBe(true);
+    expect(sitemapEntries(getRouter()).every(entry => entry.lastmod === (['/privacy/', '/accessibility/'].includes(entry.path) ? '2026-12-25' : '2026-11-24'))).toBe(true);
     const xml = sitemapXML('https://tntdomestics.com', [{ path: '/', lastmod: '2026-11-24' }, { path: '/book/' }]);
     expect(xml.match(/<lastmod>/g)).toHaveLength(1);
     expect(xml).toContain('<loc>https://tntdomestics.com/book/</loc></url>');

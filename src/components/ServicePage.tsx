@@ -84,7 +84,7 @@ const ServicePage = ({
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <main>
+      <main id="main-content">
         {/* Hero */}
         <section className="relative min-h-[90vh] flex items-center pt-32 pb-20 overflow-hidden">
           <div className="absolute inset-0 z-0">
@@ -97,12 +97,12 @@ const ServicePage = ({
           <div className="container-wide mx-auto px-6 relative z-10">
             <div className="max-w-3xl">
               <div className="inline-flex items-center gap-2 bg-primary/20 backdrop-blur-xs border border-primary/30 rounded-full px-4 py-2 mb-6 animate-fade-in">
-                <BadgeIcon className="w-4 h-4 text-primary" />
+                <BadgeIcon className="w-4 h-4 text-primary-bright" />
                 <span className="text-sm font-medium text-primary-foreground">{eyebrow}</span>
               </div>
 
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary-foreground leading-[1.1] md:leading-none mb-6 animate-fade-in-up">
-                {title} <span className="text-primary">{titleAccent}</span>
+                {title} <span className="text-primary-bright">{titleAccent}</span>
               </h1>
 
               <p className="text-lg md:text-xl text-primary-foreground/80 mb-8 max-w-2xl animate-fade-in-up animation-delay-100">
@@ -196,7 +196,7 @@ const ServicePage = ({
                   <Clock className="w-10 h-10 mb-4" />
                   <p className="text-4xl font-bold mb-2">{highlightValue}</p>
                   <p className="text-xl font-semibold mb-4">{highlightTitle}</p>
-                  <p className="text-primary-foreground/80">{highlightBody}</p>
+                  <p className="text-primary-foreground/90">{highlightBody}</p>
                 </div>
                 <div className="absolute -top-4 -right-4 w-full h-full bg-lavender-200/50 rounded-2xl -z-10" />
               </div>
@@ -241,7 +241,7 @@ const ServicePage = ({
           <div className="absolute top-0 right-0 w-96 h-96 bg-lavender-500/20 rounded-full blur-3xl" />
           <div className="container-narrow mx-auto text-center relative z-10">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">{ctaHeadline}</h2>
-            <p className="text-xl text-primary-foreground/80 mb-8">{ctaBody}</p>
+            <p className="text-xl text-primary-foreground/90 mb-8">{ctaBody}</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" variant="secondary" className="group" asChild>
                 <Link to="/book/" search={service ? { service } : {}}>
