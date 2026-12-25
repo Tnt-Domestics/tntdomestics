@@ -1,5 +1,7 @@
 # Project rules
 
+- Chatbot: use the AI Gateway SDK server-side, verify each visitor's bearer token, and scope saved history to that visitor; only server code writes replies. Why: one private saved conversation must never expose another visitor's messages.
+
 - Framework: TanStack Start (file routes in `src/routes/`, root shell and site-wide head tags in `src/routes/__root.tsx`). Why: migrated from Vite + React Router for SSR and per-page SEO metadata.
 - Each page route sets its own `head()` title/description; site-wide tags (Google tag GTM-PJNS78KT, fonts) live in `__root.tsx`. Why: index.html no longer exists.
 - Theme tokens and custom utilities live in `src/styles.css` (Tailwind v4, no tailwind.config). Why: Tailwind v4 is CSS-first.

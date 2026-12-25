@@ -1,4 +1,6 @@
-import { useEffect } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
+import type { Session } from "@supabase/supabase-js";
+import { supabase } from "@/integrations/supabase/client";
 import {
   HeadContent,
   Link,
@@ -20,6 +22,7 @@ import consentDefaults from "@/lib/consent-defaults.js?raw";
 import appCss from "../styles.css?url";
 
 const SITE_TITLE = "TNT Domestics | Residential, Commercial & Government Cleaning";
+const Chatbot = lazy(() => import("@/components/Chatbot"));
 const SITE_DESCRIPTION =
   "TNT Domestics delivers professional cleaning solutions for government facilities, commercial environments, and luxury residences across Texas, California, and Hawaii. MBE/WBE/HUB Certified.";
 
@@ -80,7 +83,17 @@ function RootShell({ children }: { children: React.ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const [session, setSession] = useState<Session | null>(null);
+  const [hydrated, setHydrated] = useState(false);
   useEffect(() => { captureAttribution(); }, []);
+  useEffect(() => {
+    setHydrated(true);
+    const { data: { subscription } } = supabase.auth.onAuthStateChange((event, nextSession) => {
+      if (event === "INITIAL_SESSION" || event === "SIGNED_IN" || event === "SIGNED_OUT" || event === "USER_UPDATED" || event === "TOKEN_REFRESHED") setSession(nextSession);
+      if (event === "SIGNED_OUT") queryClient.clear();
+    });
+    return () => subscription.unsubscribe();
+  }, [queryClient]);
   return (
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
@@ -90,6 +103,7 @@ function RootComponent() {
           <Outlet />
         </div>
         <CookieConsent />
+        {hydrated && <Suspense fallback={null}><Chatbot session={session} /></Suspense>}
       </TooltipProvider>
     </QueryClientProvider>
   );

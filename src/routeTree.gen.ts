@@ -26,6 +26,7 @@ import { Route as PrivateJetCleaningRouteImport } from './routes/private-jet-cle
 import { Route as ResidentialRouteImport } from './routes/residential'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SupplyDistributionRouteImport } from './routes/supply-distribution'
+import { Route as ApiChatRouteImport } from './routes/api/chat'
 import { Route as ServiceAreasIndexRouteImport } from './routes/service-areas/index'
 import { Route as ServiceAreasAustinRouteImport } from './routes/service-areas/austin'
 import { Route as ServiceAreasCaliforniaRouteImport } from './routes/service-areas/california'
@@ -119,6 +120,11 @@ const SupplyDistributionRoute = SupplyDistributionRouteImport.update({
   path: '/supply-distribution',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiChatRoute = ApiChatRouteImport.update({
+  id: '/api/chat',
+  path: '/api/chat',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServiceAreasIndexRoute = ServiceAreasIndexRouteImport.update({
   id: '/service-areas/',
   path: '/service-areas/',
@@ -169,6 +175,7 @@ export interface FileRoutesByFullPath {
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/supply-distribution': typeof SupplyDistributionRoute
+  '/api/chat': typeof ApiChatRoute
   '/service-areas/austin': typeof ServiceAreasAustinRoute
   '/service-areas/california': typeof ServiceAreasCaliforniaRoute
   '/service-areas/hawaii': typeof ServiceAreasHawaiiRoute
@@ -194,6 +201,7 @@ export interface FileRoutesByTo {
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/supply-distribution': typeof SupplyDistributionRoute
+  '/api/chat': typeof ApiChatRoute
   '/service-areas/austin': typeof ServiceAreasAustinRoute
   '/service-areas/california': typeof ServiceAreasCaliforniaRoute
   '/service-areas/hawaii': typeof ServiceAreasHawaiiRoute
@@ -220,6 +228,7 @@ export interface FileRoutesById {
   '/residential': typeof ResidentialRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/supply-distribution': typeof SupplyDistributionRoute
+  '/api/chat': typeof ApiChatRoute
   '/service-areas/austin': typeof ServiceAreasAustinRoute
   '/service-areas/california': typeof ServiceAreasCaliforniaRoute
   '/service-areas/hawaii': typeof ServiceAreasHawaiiRoute
@@ -247,6 +256,7 @@ export interface FileRouteTypes {
     | '/residential'
     | '/sitemap.xml'
     | '/supply-distribution'
+    | '/api/chat'
     | '/service-areas/austin'
     | '/service-areas/california'
     | '/service-areas/hawaii'
@@ -272,6 +282,7 @@ export interface FileRouteTypes {
     | '/residential'
     | '/sitemap.xml'
     | '/supply-distribution'
+    | '/api/chat'
     | '/service-areas/austin'
     | '/service-areas/california'
     | '/service-areas/hawaii'
@@ -297,6 +308,7 @@ export interface FileRouteTypes {
     | '/residential'
     | '/sitemap.xml'
     | '/supply-distribution'
+    | '/api/chat'
     | '/service-areas/austin'
     | '/service-areas/california'
     | '/service-areas/hawaii'
@@ -323,6 +335,7 @@ export interface RootRouteChildren {
   ResidentialRoute: typeof ResidentialRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SupplyDistributionRoute: typeof SupplyDistributionRoute
+  ApiChatRoute: typeof ApiChatRoute
   ServiceAreasAustinRoute: typeof ServiceAreasAustinRoute
   ServiceAreasCaliforniaRoute: typeof ServiceAreasCaliforniaRoute
   ServiceAreasHawaiiRoute: typeof ServiceAreasHawaiiRoute
@@ -452,6 +465,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SupplyDistributionRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/chat': {
+      id: '/api/chat'
+      path: '/api/chat'
+      fullPath: '/api/chat'
+      preLoaderRoute: typeof ApiChatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/service-areas/': {
       id: '/service-areas/'
       path: '/service-areas'
@@ -515,6 +535,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResidentialRoute: ResidentialRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SupplyDistributionRoute: SupplyDistributionRoute,
+  ApiChatRoute: ApiChatRoute,
   ServiceAreasAustinRoute: ServiceAreasAustinRoute,
   ServiceAreasCaliforniaRoute: ServiceAreasCaliforniaRoute,
   ServiceAreasHawaiiRoute: ServiceAreasHawaiiRoute,

@@ -41,6 +41,12 @@ function Page() {
       </section>
 
       <section>
+        <h2>AI assistant and saved conversations</h2>
+        <p>If you choose to use our AI assistant, you sign in so your saved conversation is linked to your account. Your messages and the assistant’s replies are stored with Lovable Cloud and sent through our AI service to generate answers. Your chat is not published or shared with other visitors. Sign-in stores a session on your device so you can return to your conversation.</p>
+        <p>Do not include passwords, payment details or other sensitive information in chat. The assistant provides general service guidance, not confirmed prices or appointments. To request removal of your saved chat, call us or email us using the contact information above.</p>
+      </section>
+
+      <section>
         <h2>Visit statistics</h2>
         <p>
           We count basic visit statistics for every visitor, whatever you choose on our cookie banner: pages visited,

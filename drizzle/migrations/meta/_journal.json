@@ -8,6 +8,13 @@
       "when": 1795482006617,
       "tag": "0000_create_booking_requests",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798176048582,
+      "tag": "0001_private_chat_history",
+      "breakpoints": true
     }
   ]
 }

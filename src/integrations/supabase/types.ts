@@ -23,12 +23,13 @@ export type Database = {
           event_id: string
           full_name: string
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           phone: string
           preferred_date: string | null
           service: string
           zip: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           created_at?: string
@@ -37,7 +38,7 @@ export type Database = {
           event_id: string
           full_name: string
           id?: string
-          payload: Json
+          payload: NonNullable<Json>
           phone: string
           preferred_date?: string | null
           service: string
@@ -51,13 +52,68 @@ export type Database = {
           event_id?: string
           full_name?: string
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           phone?: string
           preferred_date?: string | null
           service?: string
           zip?: string | null
         }
         Relationships: []
+      }
+      chat_conversations: {
+        Row: {
+          active_request: string | null
+          created_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          active_request?: string | null
+          created_at?: string
+          user_id: string
+        }
+        Update: {
+          active_request?: string | null
+          created_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
+      chat_messages: {
+        Row: {
+          content: string
+          created_at: string
+          id: string
+          request_id: string
+          role: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          content: string
+          created_at?: string
+          id?: string
+          request_id: string
+          role: string
+          user_id: string
+        }
+        Update: {
+          content?: string
+          created_at?: string
+          id?: string
+          request_id?: string
+          role?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "chat_messages_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "chat_conversations"
+            referencedColumns: ["user_id"]
+          },
+        ]
       }
       quote_requests: {
         Row: {
@@ -72,6 +128,7 @@ export type Database = {
           service: string
           submission_key: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           details: string
