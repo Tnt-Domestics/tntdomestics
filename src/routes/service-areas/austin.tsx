@@ -36,7 +36,7 @@ function Page() {
       heroImage={hero}
       heroImageAlt="Modern luxury kitchen in an Austin home"
       h1="Luxury House Cleaning in West Lake Hills, Tarrytown & Barton Creek"
-      answer="TNT Domestics provides discreet estate housekeeping for Austin's west side and central neighborhoods, from hillside contemporaries in West Lake Hills to historic homes in Old Enfield and lake houses on Lake Travis. Every home gets a written scope and a direct point of contact."
+      answer="TNT Domestics provides professional estate housekeeping for Austin's west side and central neighborhoods, from hillside contemporaries in West Lake Hills to historic homes in Old Enfield and lake houses on Lake Travis. Every home gets a written scope and a direct point of contact."
       listEyebrow="Popular services here"
       listHeadline="Popular services here"
       items={[

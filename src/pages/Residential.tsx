@@ -17,11 +17,11 @@ const Residential = () => (
     heroImageAlt="Luxury residential living room"
     title="Luxury House Cleaning & Estate Housekeeping"
     titleAccent=""
-    tagline="TNT Domestics provides discreet, white-glove house cleaning for estates, penthouses and second homes in San Antonio's and Austin's finest neighborhoods, with contracted programs in California and Hawaii. Every home gets a signed service agreement, a direct point of contact and a documented cleaning protocol, from weekly housekeeping to seasonal deep cleans."
+    tagline="TNT Domestics provides professional, white-glove house cleaning for estates, penthouses and second homes in San Antonio's and Austin's finest neighborhoods, with contracted programs in California and Hawaii. Every home gets a signed service agreement, a direct point of contact and a documented cleaning protocol, from weekly housekeeping to seasonal deep cleans."
     introEyebrow="Private Residence Standards"
     introHeadline="Care Tailored to"
     introHeadlineAccent="Your Home"
-    intro="Every household we serve is under a signed service agreement with clearly defined scope, cadence, and expectations. From daily upkeep to seasonal deep cleans, our residential teams deliver consistent, discreet results that respect your home, your privacy, and your routine."
+    intro="Every household we serve is under a signed service agreement with clearly defined scope, cadence, and expectations. From daily upkeep to seasonal deep cleans, our residential teams deliver consistent, detail-oriented results that respect your home, your privacy, and your routine."
     servicesEyebrow="Residential Services"
     servicesHeadline="A Complete Program for the Private Home"
     services={[
@@ -52,7 +52,7 @@ const Residential = () => (
       },
       {
         icon: Shield,
-        title: 'Discreet Staffing',
+        title: 'Background-Checked Professionals',
         description: 'Background-checked crews trained to work seamlessly around your family and household staff.',
       },
       {

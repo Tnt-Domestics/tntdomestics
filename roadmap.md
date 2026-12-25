@@ -25,3 +25,5 @@
 
 - [x] Accessibility: fix contrast, unnamed buttons, landmarks, skip link, focus and reduced motion on all pages
 - [x] Cookie banner (asks only where required), Cookie settings footer link, privacy policy page
+
+- [x] Replace discreet and discerning throughout the site and verify updated pages

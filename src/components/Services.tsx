@@ -27,7 +27,7 @@ const Services = () => {
       icon: Home,
       title: 'Luxury Residential Cleaning',
       description: 'Customized cleaning services delivered under contractual agreements, designed for homeowners who expect discretion, detail, and trust.',
-      features: ['Personalized service plans', 'Vetted professionals', 'Discreet operations'],
+      features: ['Personalized service plans', 'Vetted professionals', 'Professional service'],
     },
     {
       icon: Truck,

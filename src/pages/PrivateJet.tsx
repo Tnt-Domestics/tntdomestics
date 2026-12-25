@@ -51,7 +51,7 @@ const PrivateJet = () => {
     'Aviation-approved cleaning agents only',
     'FOD-conscious procedures on every service',
     'Background-checked personnel',
-    'Discreet on-tarmac and hangar operations',
+    'Professional on-tarmac and hangar operations',
     'Flexible overnight and pre-flight scheduling',
     'Detailed service logs for each aircraft',
   ];
