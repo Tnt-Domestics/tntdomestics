@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FaqSection from "@/components/FaqSection";
 import BookingForm from "@/components/BookingForm";
+import CallButton from "@/components/CallButton";
 import { pageHead } from "@/lib/seo";
 import { bookFaqs } from "@/content/faqs";
 
@@ -33,6 +34,7 @@ function Page() {
             <span className="inline-block bg-primary/20 border border-primary/30 rounded-full px-4 py-2 mb-6 text-sm font-medium">Private Consultations &amp; Quotes</span>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] mb-6">Schedule a Private Consultation</h1>
             <p className="text-lg md:text-xl text-primary-foreground/90 max-w-2xl">Tell us about your home or facility and when you'd like to begin. A TNT Domestics coordinator will contact you within one business day to discuss your needs and prepare your written care plan and quote. Commercial, government and aviation clients receive a scoped proposal.</p>
+            <div className="mt-6 flex flex-col sm:flex-row"><CallButton /></div>
           </div>
         </section>
         <section className="section-padding">

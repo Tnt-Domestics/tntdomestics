@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import CallButton from '@/components/CallButton';
 
 type Props = { eyebrow: string; title: string; updated: string; children: ReactNode };
 
@@ -14,6 +15,7 @@ const LegalPage = ({ eyebrow, title, updated, children }: Props) => (
           <span className="inline-block bg-primary-foreground/10 border border-primary-foreground/30 rounded-full px-4 py-2 mb-6 text-sm font-medium">{eyebrow}</span>
           <h1 className="text-4xl md:text-5xl font-bold leading-[1.1] mb-4">{title}</h1>
           <p className="text-primary-foreground/90">Last updated {updated}</p>
+          <div className="mt-6 flex flex-col sm:flex-row"><CallButton /></div>
         </div>
       </section>
       <section className="section-padding">

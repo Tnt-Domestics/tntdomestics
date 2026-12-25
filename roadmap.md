@@ -31,3 +31,6 @@
 - [x] Make every homepage service box clickable, leading to its picture-led service page
 - [x] Add service-specific booking steps and a supply distribution page
 - [x] Verify all box-to-page-to-booking journeys on desktop and phone
+
+- [x] Add prominent Call Us buttons to every public page and service closing section
+- [x] Verify call links and phone layouts across all public pages

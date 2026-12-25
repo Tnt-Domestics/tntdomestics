@@ -5,6 +5,7 @@ import { Link } from '@tanstack/react-router';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FaqSection from '@/components/FaqSection';
+import CallButton from '@/components/CallButton';
 import { aviationFaqs } from '@/content/faqs';
 import jetHero from '@/assets/jet-hero.jpg';
 import jetAfter1 from '@/assets/jet-after-1.jpg';
@@ -97,6 +98,7 @@ const PrivateJet = () => {
                     <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                   </Link>
                 </Button>
+                <CallButton />
               </div>
             </div>
           </div>
@@ -290,6 +292,7 @@ const PrivateJet = () => {
                   <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                 </Link>
               </Button>
+              <CallButton />
               <Button
                 size="lg"
                 variant="outline"

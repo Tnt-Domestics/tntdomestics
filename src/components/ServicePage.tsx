@@ -7,6 +7,7 @@ import Footer from '@/components/Footer';
 import FaqSection, { type Faq } from '@/components/FaqSection';
 import type { ReactNode } from 'react';
 import ServiceJourney from '@/components/ServiceJourney';
+import CallButton from '@/components/CallButton';
 
 
 export type ServiceItem = {
@@ -120,6 +121,7 @@ const ServicePage = ({
                     <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                   </Link>
                 </Button>
+                <CallButton />
               </div>
             </div>
           </div>
@@ -258,6 +260,7 @@ const ServicePage = ({
                   <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                 </Link>
               </Button>
+              <CallButton />
               <Button
                 size="lg"
                 variant="outline"

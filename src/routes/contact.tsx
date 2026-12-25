@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Contact from "@/components/Contact";
+import CallButton from "@/components/CallButton";
 import FaqSection from "@/components/FaqSection";
 import { pageHead } from "@/lib/seo";
 import { homeFaqs } from "@/content/faqs";
@@ -22,6 +23,7 @@ function Page() {
           <p className="text-lg text-muted-foreground">
             Call 830-500-5791, email management@tntdomestics.com or submit the quote form. We respond to all inquiries within 24 business hours.
           </p>
+          <div className="mt-6 flex flex-col sm:flex-row justify-center"><CallButton lightSurface /></div>
         </div>
         <Contact />
         <FaqSection faqs={homeFaqs.slice(1)} className="bg-muted/30" />

@@ -6,6 +6,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FaqSection, { type Faq } from '@/components/FaqSection';
 import ServiceJourney from '@/components/ServiceJourney';
+import CallButton from '@/components/CallButton';
 
 export type ListItem = { title: string; description?: string };
 
@@ -54,9 +55,7 @@ const ContentPage = ({
                   {ctaLabel} <ArrowRight className="w-4 h-4 ml-2 transition-transform group-hover:translate-x-1" />
                 </Link>
               </Button>
-              <Button size="lg" variant="outline" className="bg-transparent border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground" asChild>
-                <a href="tel:830-500-5791">Call 830-500-5791</a>
-              </Button>
+              <CallButton />
             </div>
           </div>
         </div>
@@ -99,6 +98,7 @@ const ContentPage = ({
             <Button size="lg" variant="secondary" asChild>
               <Link to="/book/" search={service ? { service } : {}}>{ctaLabel}</Link>
             </Button>
+            <CallButton />
             <Button size="lg" variant="outline" className="bg-transparent border-primary-foreground/40 text-primary-foreground hover:bg-primary-foreground/10 hover:text-primary-foreground" asChild>
               <Link to="/contact/">Contact Us</Link>
             </Button>

@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import FaqSection from "@/components/FaqSection";
+import CallButton from "@/components/CallButton";
 import { pageHead } from "@/lib/seo";
 import * as F from "@/content/faqs";
 
@@ -33,6 +34,7 @@ function Page() {
           <p className="text-lg text-muted-foreground">
             Answers about luxury house cleaning, estate care, commercial janitorial services, government facilities, post-construction cleanup and aviation cleaning in San Antonio, Austin, California and Hawaii.
           </p>
+          <div className="mt-6 flex flex-col sm:flex-row justify-center"><CallButton lightSurface /></div>
         </div>
         {groups.map((g, i) => (
           <FaqSection key={g.title} faqs={g.faqs} title={g.title} eyebrow="FAQ" className={i % 2 ? "bg-muted/30" : "bg-background"} />
