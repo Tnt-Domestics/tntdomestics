@@ -19,7 +19,7 @@ const STEPS = [
   { icon: Phone, title: "We reach out", body: "A coordinator contacts you within one business day by your preferred method." },
   { icon: CalendarCheck, title: "Your consultation", body: "We discuss your home or facility, priorities and schedule." },
   { icon: ClipboardCheck, title: "Your written care plan", body: "You receive a tailored care plan and quote before anything is scheduled." },
-  { icon: Sparkles, title: "We begin", body: "Background-checked, NDA-bound professionals follow your care plan on every visit." },
+  { icon: Sparkles, title: "We begin", body: "Background-checked professionals follow your care plan on every visit." },
 ];
 
 function Page() {

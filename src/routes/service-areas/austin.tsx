@@ -81,7 +81,7 @@ function Page() {
     "blurb": "Lake Travis and Hill Country estates, including lake houses that need upkeep between visits."
   }
 ]} />
-      <StandardsList items={["Background-checked, NDA-bound personnel", "Direct point of contact", "Low-VOC and unscented options", "Written scope and service logs"]} />
+      <StandardsList items={["Background-checked personnel", "Direct point of contact", "Low-VOC and unscented options", "Written scope and service logs"]} />
     </ContentPage>
   );
 }

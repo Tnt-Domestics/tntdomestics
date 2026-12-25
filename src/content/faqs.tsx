@@ -46,7 +46,7 @@ export const residentialFaqs: Faq[] = [
   { q: 'How do you clean marble, natural stone, hardwood and brass?', a: 'We select cleaning products and techniques for the specific material rather than using one product throughout the home. Your written care plan records fine finishes and special surface requirements so those details guide the service.' },
   { q: 'What is included in an estate cleaning care plan?', a: 'Your care plan documents the agreed cleaning scope, schedule, household preferences and requirements for specialty surfaces. A direct point of contact coordinates those details, with service logs and a written agreement setting clear expectations.' },
   { q: 'Do you clean second homes and prepare residences for events?', a: 'Yes. TNT Domestics serves estates, penthouses and second homes, and offers event preparation and post-event cleaning. Tell us how the residence is used and the timing of your arrival or event so the requested work can be scoped.' },
-  { q: 'How do you protect privacy during residential cleaning?', a: 'Residential cleaning personnel are background-checked and NDA-bound. We document household preferences and coordinate through a direct point of contact, with discretion built into the agreed care plan.' },
+  { q: 'How do you protect privacy during residential cleaning?', a: 'Residential cleaning personnel are background-checked. We document household preferences and coordinate through a direct point of contact, with discretion built into the agreed care plan.' },
 ];
 
 export const constructionFaqs: Faq[] = [

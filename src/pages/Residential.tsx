@@ -53,7 +53,7 @@ const Residential = () => (
       {
         icon: Shield,
         title: 'Discreet Staffing',
-        description: 'Background-checked, NDA-bound crews trained to work seamlessly around your family and household staff.',
+        description: 'Background-checked crews trained to work seamlessly around your family and household staff.',
       },
       {
         icon: Shirt,
@@ -71,7 +71,7 @@ const Residential = () => (
     standardsHeadlineAccent="Private Estate"
     standardsBlurb="Every home is different. Every home receives a documented protocol, a written care plan, and a direct point of contact who keeps your preferences documented."
     standards={[
-      'Background-checked, NDA-bound personnel',
+      'Background-checked personnel',
       'Written care plans for continuity of care',
       'Material-safe products for stone, wood, and metals',
       'Documented scope of work and service logs',

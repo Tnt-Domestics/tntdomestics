@@ -77,7 +77,7 @@ function Page() {
     "blurb": "Estates and ocean-view homes in coastal San Diego County."
   }
 ]} />
-      <StandardsList items={["Background-checked, NDA-bound personnel", "Coordination with house managers and staff", "Material-safe products for stone, wood and metals", "Written scope and service logs"]} />
+      <StandardsList items={["Background-checked personnel", "Coordination with house managers and staff", "Material-safe products for stone, wood and metals", "Written scope and service logs"]} />
     </ContentPage>
   );
 }

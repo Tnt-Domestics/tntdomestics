@@ -24,7 +24,7 @@ function Page() {
         { title: "MBE, WBE, SBE, HUB and AABE certified" },
         { title: "SAM registered", description: "UEI Z11EBUHZY3U5" },
         { title: "NAICS 561720 & 562119", description: "Janitorial Services; Other Waste Collection" },
-        { title: "Background-checked, NDA-bound crews" },
+        { title: "Background-checked crews" },
         { title: "Based in San Antonio, TX", description: "Serving Texas, California and Hawaii" },
         { title: "Written service agreements", description: "Defined scope, cadence and reporting on every account" },
       ]}

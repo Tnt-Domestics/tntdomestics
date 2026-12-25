@@ -23,7 +23,7 @@ const faqs = [
 export const Route = createFileRoute("/service-areas/san-antonio")({
   staticData: { sitemap: true, sitemapLastmod: "2026-11-24" },
   head: () => ({
-    ...pageHead("/service-areas/san-antonio/", "Luxury House Cleaning Alamo Heights, Olmos Park & The Dominion", "Estate housekeeping in Alamo Heights, Olmos Park, Terrell Hills, Monte Vista, The Dominion, Shavano Park and Cordillera Ranch. Background-checked, NDA-bound crews.", { faqs }),
+    ...pageHead("/service-areas/san-antonio/", "Luxury House Cleaning Alamo Heights, Olmos Park & The Dominion", "Estate housekeeping in Alamo Heights, Olmos Park, Terrell Hills, Monte Vista, The Dominion, Shavano Park and Cordillera Ranch. Background-checked crews.", { faqs }),
   }),
   component: Page,
 });
@@ -89,7 +89,7 @@ function Page() {
     "blurb": "Hill Country estates and second homes, including pre-arrival preparation when owners have been away."
   }
 ]} />
-      <StandardsList items={["Background-checked, NDA-bound personnel", "Direct point of contact", "Gate and alarm protocols followed", "Material-safe products for stone, wood and brass"]} />
+      <StandardsList items={["Background-checked personnel", "Direct point of contact", "Gate and alarm protocols followed", "Material-safe products for stone, wood and brass"]} />
     </ContentPage>
   );
 }

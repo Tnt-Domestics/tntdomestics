@@ -77,7 +77,7 @@ function Page() {
     "blurb": "North Shore homes needing consistent care between visits."
   }
 ]} />
-      <StandardsList items={["Background-checked, NDA-bound personnel", "Flexible scheduling around arrivals and departures", "Photo report after each visit on request", "Written scope and service logs"]} />
+      <StandardsList items={["Background-checked personnel", "Flexible scheduling around arrivals and departures", "Photo report after each visit on request", "Written scope and service logs"]} />
     </ContentPage>
   );
 }

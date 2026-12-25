@@ -50,7 +50,7 @@ const PrivateJet = () => {
   const standards = [
     'Aviation-approved cleaning agents only',
     'FOD-conscious procedures on every service',
-    'Background-checked, NDA-bound personnel',
+    'Background-checked personnel',
     'Discreet on-tarmac and hangar operations',
     'Flexible overnight and pre-flight scheduling',
     'Detailed service logs for each aircraft',
